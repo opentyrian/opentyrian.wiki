@@ -16,9 +16,10 @@ There are also console builds for [Android](http://sourceforge.net/projects/libs
 
 ## Building
 If you'd prefer to build OpenTyrian yourself, clone the repository, acquire the SDL and SDL\_net development libraries, and...
-  * on Linux: run `make release`
-  * on Windows: install MinGW, rub your lucky rabbit's foot, and run `make release`
+
+ * on Linux: run `make release`
+ * on Windows: install MinGW, rub your lucky rabbit's foot, and run `make release`
 
 ## Contacting the development team
-  * [#tyrian](irc://irc.freenode.net/#tyrian) on [freenode](http://www.freenode.net)
-  * the [OpenTyrian forum](http://tyrian2k.proboards.com/board/5/opentyrian-general-discussion)
+ * [#tyrian](irc://irc.freenode.net/#tyrian) on [freenode](http://www.freenode.net)
+ * the [OpenTyrian forum](http://tyrian2k.proboards.com/board/5/opentyrian-general-discussion)
