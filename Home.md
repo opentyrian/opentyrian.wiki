@@ -23,3 +23,6 @@ If you'd prefer to build OpenTyrian yourself, clone the repository, acquire the 
 ## Contacting the development team
  * [#tyrian](irc://irc.freenode.net/#tyrian) on [freenode](http://www.freenode.net)
  * the [OpenTyrian forum](http://tyrian2k.proboards.com/board/5/opentyrian-general-discussion)
+
+## Miscellanea
+ * [Frequently Asked Questions](FAQ)
